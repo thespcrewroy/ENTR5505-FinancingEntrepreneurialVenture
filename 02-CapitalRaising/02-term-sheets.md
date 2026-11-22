@@ -398,7 +398,7 @@ The greater valuation of either 1x money back or the valuation-as-converted valu
 
 ---
 
-## Conclusion
+# Conclusion
 * **Convertible Note:** quick and cheap debt with a maturity deadline. The investor can pick the best ownership outcome at maturity.
 * **SAFE:** removes the debt risk entirely and fixes the investor's ownership upfront. Simpler for founders.
 * **Revenue Buyback SAFE:** Good for companies that may never raise again. Painful if profit margins are thin.
