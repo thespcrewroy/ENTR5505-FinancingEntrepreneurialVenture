@@ -368,7 +368,7 @@ The greater valuation of either 1x money back or the valuation-as-converted valu
 
 ---
 
-# Instrument: Calm Company Fund Bootstrapped Shared Earnings Agreement
+# Instrument: Calm Bootstrapped Shared Earnings Agreement
 
 ## How It Works
 * The investor gets a **Percentage of Founder Earnings** (`net income + founders' salaries`)
