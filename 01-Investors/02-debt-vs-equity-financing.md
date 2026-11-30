@@ -14,11 +14,11 @@
 
 ## Example: Raising $100 Through Equity-Financing
 * An investor gives the company $100 in exchange for shares
-  * **T:X** means that the investment terms have to be negotiated
-  * **Liq:A/IPO** refers to liquidation preference
-    * This determines how proceeds are distributed if the company is sold or shut down
-    * A “1×” liquidation preference would generally allow the investor to recover their original $100
-    * Only the liquidation preference investor gets some form of gauranteed money back
+* **T:X** means that the investment terms have to be negotiated
+* **Liq:A/IPO** refers to liquidation preference
+  * This determines how proceeds are distributed if the company is sold or shut down
+  * A “1×” liquidation preference would generally allow the investor to recover their original $100
+  * Only the liquidation preference investor gets some form of gauranteed money back
 
 ## Example: 0 to $100 Million
 * Shows the extreme upside of equity
