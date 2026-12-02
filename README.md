@@ -22,19 +22,18 @@
 <summary>📖 Table of Contents</summary>
 <br />
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#table-of-contents)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/dark.png)](#table-of-contents)
 
 ## Table of Contents
 
 - [Personnel](#personnel)
 - [Prerequisites](#prerequisites)
 - [Materials](#materials)
-- [Topics](#topics)
 - [Grading Weights](#grading-weights)
 - [Late Submission Policy](#late-submission-policy)
 </details>
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#personnel)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/dark.png)](#personnel)
 
 ## Personnel
 Professor: Jim Flannery <br>
