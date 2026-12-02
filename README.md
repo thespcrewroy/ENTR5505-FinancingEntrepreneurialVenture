@@ -38,17 +38,17 @@
 ## Personnel
 Professor: Jim Flannery <br>
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#prerequisites)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/dark.png)](#prerequisites)
 
 ## Prerequisites
 ENTR 5500 (Introduction to Entrepreneurship)
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#directory-structure)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/dark.png)](#directory-structure)
 
 ## Materials
 Course Packet ENTR 5505 Bel-Jean Copy-Print Center
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#grading)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/dark.png)](#grading)
 
 ## Grading Weights
 |      Tag                 | Weight |
@@ -75,7 +75,7 @@ Course Packet ENTR 5505 Bel-Jean Copy-Print Center
 | `D`    | `[60, 70)` |
 | `F`    | `[0, 60)`  |
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#late-submission-policy)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/dark.png)](#late-submission-policy)
 
 ## Late Submission Policy
 |     Category     |   Points After Penalty    |
@@ -87,7 +87,7 @@ Course Packet ENTR 5505 Bel-Jean Copy-Print Center
 | `96hrs to 120hrs`| `pointsEarned - 50`       |
 | `>= 48hrs`       | `0`                       |
 
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/grass.png)](#footer)
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/dark.png)](#footer)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-red.svg)](https://opensource.org/license/mit)
 
